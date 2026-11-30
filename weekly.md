@@ -1,10 +1,10 @@
-# Weekly review · 2026-11-16 to 2026-11-22
+# Weekly review · 2026-11-23 to 2026-11-29
 
-7 observed active days · 779 commits · 35.62h tracked focus time.
+7 observed active days · 169 commits · 10.22h tracked focus time.
 
 Coverage: focus readings on 7/7 days; commit readings on 7/7 days.
 
-Focus comparison withheld: both periods need complete, equal-length coverage.
+Tracked focus changed by -25.4h versus the previous period.
 
 ## First contact
 
@@ -59,9 +59,6 @@ Tracked language use or repository observations during this period; not a measur
 - React Native
 - Expo
 - Drizzle ORM
-- Transformers
-- OpenAI SDK
-- LangChain
 
 ## Milestones
 
