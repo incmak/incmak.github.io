@@ -1,6 +1,6 @@
 # Weekly review · 2026-11-23 to 2026-11-29
 
-7 observed active days · 169 commits · 10.22h tracked focus time.
+7 observed active days · 168 commits · 10.22h tracked focus time.
 
 Coverage: focus readings on 7/7 days; commit readings on 7/7 days.
 
@@ -14,46 +14,46 @@ No new technology first contacts in this period.
 
 Tracked language use or repository observations during this period; not a measure of proficiency.
 
-- pytest
-- pre-commit
 - pandas
 - Zod
-- Vue
-- Vitest
 - Vite
-- Uvicorn
 - Tailwind CSS
 - Swift Package Manager
 - Swift
-- Starlette
 - Shell
-- SQLite
-- SQLAlchemy
 - SCSS
-- Resend
-- Redis
 - Recharts
 - React
 - Python
-- Prisma
-- PostgreSQL
 - Playwright
-- PLpgSQL
 - Next.js
-- Make
 - JavaScript
-- Helm
 - HTML
 - GitHub Actions
 - GSAP
+- CSS
+- C
+- pytest
+- pre-commit
+- Vue
+- Vitest
+- Uvicorn
+- Starlette
+- SQLite
+- SQLAlchemy
+- Resend
+- Redis
+- Prisma
+- PostgreSQL
+- PLpgSQL
+- Make
+- Helm
 - Firebase
 - FastAPI
 - Express
 - Docker Compose
 - Docker
 - Database migrations
-- CSS
-- C
 - Anthropic SDK
 - Vercel
 - React Native
