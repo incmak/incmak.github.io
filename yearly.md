@@ -1,8 +1,8 @@
-# Yearly review · 2026-01-01 to 2026-12-06
+# Yearly review · 2026-01-01 to 2026-12-07
 
-195 observed active days · 3744 commits · 933.28h tracked focus time.
+196 observed active days · 3790 commits · 942.59h tracked focus time.
 
-Coverage: focus readings on 94/340 days; commit readings on 340/340 days.
+Coverage: focus readings on 95/341 days; commit readings on 341/341 days.
 
 This period is still in progress; today is excluded.
 
@@ -18,6 +18,7 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 - Swift
 - Shell
 - SCSS
+- Rust
 - Recharts
 - React
 - Python

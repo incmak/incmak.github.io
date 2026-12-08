@@ -1,8 +1,8 @@
-# Monthly review · 2026-12-01 to 2026-12-06
+# Monthly review · 2026-12-01 to 2026-12-07
 
-6 observed active days · 968 commits · 25.12h tracked focus time.
+7 observed active days · 1014 commits · 34.43h tracked focus time.
 
-Coverage: focus readings on 6/6 days; commit readings on 6/6 days.
+Coverage: focus readings on 7/7 days; commit readings on 7/7 days.
 
 This period is still in progress; today is excluded.
 
@@ -10,7 +10,7 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 
 ## First contact
 
-No new technology first contacts in this period.
+- Rust
 
 ## Technologies revisited
 
