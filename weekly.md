@@ -1,6 +1,6 @@
 # Weekly review · 2026-11-30 to 2026-12-06
 
-7 observed active days · 799 commits · 31.77h tracked focus time.
+7 observed active days · 779 commits · 31.77h tracked focus time.
 
 Coverage: focus readings on 7/7 days; commit readings on 7/7 days.
 
@@ -15,24 +15,24 @@ No new technology first contacts in this period.
 Tracked language use or repository observations during this period; not a measure of proficiency.
 
 - pandas
-- Zod
 - Vite
 - Tailwind CSS
 - Swift Package Manager
 - Swift
 - Shell
-- SCSS
-- Recharts
 - React
 - Python
-- Playwright
-- Next.js
 - JavaScript
 - HTML
 - GitHub Actions
-- GSAP
 - CSS
 - C
+- Zod
+- SCSS
+- Recharts
+- Playwright
+- Next.js
+- GSAP
 - pytest
 - pre-commit
 - Vue

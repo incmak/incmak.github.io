@@ -1,8 +1,8 @@
-# Yearly review · 2026-01-01 to 2026-12-10
+# Yearly review · 2026-01-01 to 2026-12-11
 
-199 observed active days · 3797 commits · 954.61h tracked focus time.
+200 observed active days · 3816 commits · 957.94h tracked focus time.
 
-Coverage: focus readings on 98/344 days; commit readings on 344/344 days.
+Coverage: focus readings on 99/345 days; commit readings on 345/345 days.
 
 This period is still in progress; today is excluded.
 
@@ -11,25 +11,26 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 ## First contact
 
 - pandas
-- Zod
+- esbuild
 - Vite
 - Tailwind CSS
 - Swift Package Manager
 - Swift
 - Shell
-- SCSS
 - Rust
-- Recharts
 - React
 - Python
-- Playwright
-- Next.js
 - JavaScript
 - HTML
 - GitHub Actions
-- GSAP
 - CSS
 - C
+- Zod
+- SCSS
+- Recharts
+- Playwright
+- Next.js
+- GSAP
 - pytest
 - pre-commit
 - Vue
@@ -69,7 +70,6 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 - Three.js
 - GLSL
 - React Three Fiber
-- esbuild
 - Stripe
 - Turborepo
 - Fastify
