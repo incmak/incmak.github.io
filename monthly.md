@@ -1,8 +1,8 @@
-# Monthly review · 2026-12-01 to 2026-12-11
+# Monthly review · 2026-12-01 to 2026-12-12
 
-11 observed active days · 1033 commits · 49.78h tracked focus time.
+12 observed active days · 1053 commits · 55.1h tracked focus time.
 
-Coverage: focus readings on 11/11 days; commit readings on 11/11 days.
+Coverage: focus readings on 12/12 days; commit readings on 12/12 days.
 
 This period is still in progress; today is excluded.
 
@@ -17,6 +17,7 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 Tracked language use or repository observations during this period; not a measure of proficiency.
 
 - pandas
+- esbuild
 - Vite
 - Tailwind CSS
 - Swift Package Manager
