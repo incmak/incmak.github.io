@@ -1,8 +1,8 @@
-# Monthly review · 2026-12-01 to 2026-12-14
+# Monthly review · 2026-12-01 to 2026-12-15
 
-14 observed active days · 1068 commits · 66.43h tracked focus time.
+15 observed active days · 1081 commits · 73.28h tracked focus time.
 
-Coverage: focus readings on 14/14 days; commit readings on 14/14 days.
+Coverage: focus readings on 15/15 days; commit readings on 15/15 days.
 
 This period is still in progress; today is excluded.
 
@@ -16,24 +16,46 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 
 Tracked language use or repository observations during this period; not a measure of proficiency.
 
+- pytest
+- pre-commit
 - pandas
 - esbuild
 - Zod
+- Vue
+- Vitest
 - Vite
+- Uvicorn
 - Tailwind CSS
 - Swift Package Manager
 - Swift
+- Starlette
 - Shell
+- SQLite
+- SQLAlchemy
 - SCSS
+- Resend
+- Redis
 - Recharts
 - React
 - Python
+- Prisma
+- PostgreSQL
 - Playwright
+- PLpgSQL
+- Make
 - JavaScript
+- Helm
 - HTML
 - GitHub Actions
+- Firebase
+- FastAPI
+- Express
+- Docker Compose
+- Docker
+- Database migrations
 - CSS
 - C
+- Anthropic SDK
 - Next.js
 - GSAP
 
