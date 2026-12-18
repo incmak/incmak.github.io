@@ -1,6 +1,6 @@
 # Monthly review · 2026-12-01 to 2026-12-17
 
-17 observed active days · 1091 commits · 78.1h tracked focus time.
+17 observed active days · 1090 commits · 78.1h tracked focus time.
 
 Coverage: focus readings on 17/17 days; commit readings on 17/17 days.
 
