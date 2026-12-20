@@ -1,6 +1,6 @@
 # Yearly review · 2026-01-01 to 2026-12-19
 
-208 observed active days · 3891 commits · 991.74h tracked focus time.
+208 observed active days · 3888 commits · 991.74h tracked focus time.
 
 Coverage: focus readings on 107/353 days; commit readings on 353/353 days.
 
