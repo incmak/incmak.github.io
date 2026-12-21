@@ -1,39 +1,60 @@
-# Weekly review · 2026-12-07 to 2026-12-13
+# Weekly review · 2026-12-14 to 2026-12-20
 
-7 observed active days · 327 commits · 35.2h tracked focus time.
+7 observed active days · 115 commits · 26.1h tracked focus time.
 
 Coverage: focus readings on 7/7 days; commit readings on 7/7 days.
 
-Tracked focus changed by +3.43h versus the previous period.
+Tracked focus changed by -9.1h versus the previous period.
 
 ## First contact
 
-- Rust
+No new technology first contacts in this period.
 
 ## Technologies revisited
 
 Tracked language use or repository observations during this period; not a measure of proficiency.
 
+- pytest
+- pre-commit
 - pandas
 - esbuild
 - Zod
+- Vue
+- Vitest
 - Vite
+- Uvicorn
 - Tailwind CSS
 - Swift Package Manager
 - Swift
 - Shell
+- SQLite
+- SQLAlchemy
 - SCSS
+- Rust
+- Resend
+- Redis
 - Recharts
 - React
 - Python
+- Prisma
+- PostgreSQL
 - Playwright
+- PLpgSQL
+- Make
 - JavaScript
+- Helm
 - HTML
 - GitHub Actions
+- Firebase
+- FastAPI
+- Express
+- Docker Compose
+- Docker
+- Database migrations
 - CSS
 - C
-- Next.js
-- GSAP
+- Anthropic SDK
+- Starlette
 
 ## Milestones
 
