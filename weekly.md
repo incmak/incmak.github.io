@@ -26,6 +26,7 @@ Tracked language use or repository observations during this period; not a measur
 - Tailwind CSS
 - Swift Package Manager
 - Swift
+- Starlette
 - Shell
 - SQLite
 - SQLAlchemy
@@ -54,7 +55,6 @@ Tracked language use or repository observations during this period; not a measur
 - CSS
 - C
 - Anthropic SDK
-- Starlette
 
 ## Milestones
 

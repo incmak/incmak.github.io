@@ -1,6 +1,6 @@
 # Monthly review · 2026-12-01 to 2026-12-21
 
-21 observed active days · 1101 commits · 88.05h tracked focus time.
+21 observed active days · 1093 commits · 88.05h tracked focus time.
 
 Coverage: focus readings on 21/21 days; commit readings on 21/21 days.
 
@@ -28,6 +28,7 @@ Tracked language use or repository observations during this period; not a measur
 - Tailwind CSS
 - Swift Package Manager
 - Swift
+- Starlette
 - Shell
 - SQLite
 - SQLAlchemy
@@ -55,7 +56,6 @@ Tracked language use or repository observations during this period; not a measur
 - CSS
 - C
 - Anthropic SDK
-- Starlette
 - Next.js
 - GSAP
 
