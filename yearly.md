@@ -1,8 +1,8 @@
-# Yearly review · 2026-01-01 to 2026-12-25
+# Yearly review · 2026-01-01 to 2026-12-26
 
-214 observed active days · 3832 commits · 1017.48h tracked focus time.
+215 observed active days · 3875 commits · 1020.83h tracked focus time.
 
-Coverage: focus readings on 113/359 days; commit readings on 359/359 days.
+Coverage: focus readings on 114/360 days; commit readings on 360/360 days.
 
 This period is still in progress; today is excluded.
 
@@ -19,6 +19,7 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 - Vitest
 - Vite
 - Uvicorn
+- Three.js
 - Tailwind CSS
 - Swift Package Manager
 - Swift
@@ -67,7 +68,6 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 - Jest
 - Java
 - Go
-- Three.js
 - GLSL
 - React Three Fiber
 - Stripe
