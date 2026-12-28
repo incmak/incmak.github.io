@@ -1,10 +1,10 @@
-# Weekly review · 2026-12-14 to 2026-12-20
+# Weekly review · 2026-12-21 to 2026-12-27
 
-7 observed active days · 118 commits · 26.1h tracked focus time.
+7 observed active days · 490 commits · 27.17h tracked focus time.
 
 Coverage: focus readings on 7/7 days; commit readings on 7/7 days.
 
-Tracked focus changed by -9.1h versus the previous period.
+Tracked focus changed by +1.07h versus the previous period.
 
 ## First contact
 
@@ -23,6 +23,7 @@ Tracked language use or repository observations during this period; not a measur
 - Vitest
 - Vite
 - Uvicorn
+- Three.js
 - Tailwind CSS
 - Swift Package Manager
 - Swift

@@ -1,8 +1,8 @@
-# Monthly review · 2026-12-01 to 2026-12-26
+# Monthly review · 2026-12-01 to 2026-12-27
 
-26 observed active days · 1055 commits · 112.67h tracked focus time.
+27 observed active days · 1123 commits · 113.58h tracked focus time.
 
-Coverage: focus readings on 26/26 days; commit readings on 26/26 days.
+Coverage: focus readings on 27/27 days; commit readings on 27/27 days.
 
 This period is still in progress; today is excluded.
 
@@ -25,6 +25,7 @@ Tracked language use or repository observations during this period; not a measur
 - Vitest
 - Vite
 - Uvicorn
+- Three.js
 - Tailwind CSS
 - Swift Package Manager
 - Swift
