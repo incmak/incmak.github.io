@@ -1,8 +1,8 @@
-# Yearly review · 2026-01-01 to 2026-12-29
+# Yearly review · 2026-01-01 to 2026-12-30
 
-218 observed active days · 3920 commits · 1033.88h tracked focus time.
+219 observed active days · 3943 commits · 1042.19h tracked focus time.
 
-Coverage: focus readings on 117/363 days; commit readings on 363/363 days.
+Coverage: focus readings on 118/364 days; commit readings on 364/364 days.
 
 This period is still in progress; today is excluded.
 
@@ -51,6 +51,7 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 - Database migrations
 - CSS
 - C
+- AppleScript
 - Anthropic SDK
 - Next.js
 - GSAP
