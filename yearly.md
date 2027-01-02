@@ -1,12 +1,20 @@
-# Yearly review · 2026-01-01 to 2026-12-31
+# Yearly review · 2027-01-01 to 2027-01-01
 
-220 observed active days · 3951 commits · 1044.11h tracked focus time.
+1 observed active days · 9 commits · 3.23h tracked focus time.
 
-Coverage: focus readings on 119/365 days; commit readings on 365/365 days.
+Coverage: focus readings on 1/1 days; commit readings on 1/1 days.
+
+This period is still in progress; today is excluded.
 
 Focus comparison withheld: both periods need complete, equal-length coverage.
 
 ## First contact
+
+No new technology first contacts in this period.
+
+## Technologies revisited
+
+Tracked language use or repository observations during this period; not a measure of proficiency.
 
 - pytest
 - pre-commit
@@ -51,31 +59,6 @@ Focus comparison withheld: both periods need complete, equal-length coverage.
 - C
 - AppleScript
 - Anthropic SDK
-- Next.js
-- GSAP
-- Vercel
-- React Native
-- Expo
-- Drizzle ORM
-- Transformers
-- OpenAI SDK
-- LangChain
-- TypeScript
-- Ruby
-- Room
-- Kotlin
-- Jest
-- Java
-- Go
-- GLSL
-- React Three Fiber
-- Stripe
-- Turborepo
-- Fastify
-- Less
-- ANTLR
-- Framer Motion
-- Mongoose
 
 ## Milestones
 
